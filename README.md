@@ -50,3 +50,33 @@ Configure any required environment variables locally before using AI integration
 ## Development Team
 
 Developed collaboratively by a team of five students as an academic project, focusing on practical scheduling challenges in educational institutions.
+
+##  Contributions 
+
+###  Heet Patel
+
+- Led the five-member development team and coordinated task allocation.
+- Developed core functionality across admin, faculty, and student modules.
+- Implemented timetable management, class scheduling, and attendance workflows.
+- Contributed to conflict detection and centralized academic data management.
+- Coordinated feature integration and project delivery for the university Tech Expo.
+
+### Abhinav Prince
+
+- Developed frontend interfaces and application components.
+- Assisted with backend development and frontend-backend integration.
+
+### Ruthvik Bitragunta
+
+- Implemented API integrations across application modules.
+- Assisted with backend development and integration workflows.
+
+### Prachi Singh
+
+- Contributed to frontend design, UI layouts, and visual consistency.
+- Prepared and presented project documentation and presentations.
+
+### Ipshita Patra
+
+- Contributed to frontend design and user interface improvements.
+- Prepared and presented project documentation and presentations.
