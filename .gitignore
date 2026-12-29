@@ -43,3 +43,9 @@ next-env.d.ts
 # firebase
 firebase-debug.log
 firestore-debug.log
+
+# SQLite runtime databases
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
